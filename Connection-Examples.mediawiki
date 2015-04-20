@@ -16,7 +16,7 @@ log.level=50
 In Python, this would be loaded like so:
 <pre>
 import DirectoryTools
-dt = DirectoryTools.DirectoryTools(false,'ad','path/to/my/config.ini')
+dt = DirectoryTools.DirectoryTools(False,'ad','path/to/my/config.ini')
 </pre>
 Alternately, this can be loaded after the fact like so:
 <pre>
