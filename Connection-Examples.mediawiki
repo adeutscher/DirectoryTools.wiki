@@ -8,7 +8,7 @@ To connect to a server via Global Catalog ('''TCP/3268''') using your configurat
 server.address='sandbox.lan'
 server.port='3268'
 server.ssl=False
-dir.base=dc='sandbox,dc=lan'
+dir.base'dc=sandbox,dc=lan'
 user.user='CN=Proxy User,CN=Users,DC=sandbox,DC=lan'
 user.password='swordfish'
 log.level=50
